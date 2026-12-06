@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Unnecessary project files
+.vscode/
+*.zip
+*.zip_old
+abt.docx
+
+# Duplicate dataset folder
+dataset/student+performance/
